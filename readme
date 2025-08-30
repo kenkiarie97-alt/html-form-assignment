@@ -1,0 +1,19 @@
+User Registration Form
+This project is a basic HTML user registration form that collects information from users about themselves, their contact details, preferences, and feedback.
+
+Features
+Personal Information: Fields for name, date of birth, age, gender, and profile photo.
+Contact and Address: Fields for email, phone number, website, address, city, country, and postal code.
+Preferences and Interests: Options for favorite color, experience level, keywords, interests, and education.
+Password: Fields to create and confirm a password.
+Feedback and Additional Information: Sections for describing yourself, giving suggestions, registration date, how you found us, uploading a resume, subscribing to a newsletter, and agreeing to terms and privacy policies.
+How to Use
+Open index.html in your web browser.
+Fill out the form fields as needed.
+Click "Register" to submit your information or "Clear Form" to reset everything.
+File List
+index.html — The main HTML file that contains the registration form.
+Author
+Your Name Here
+
+Feel free to customize further or add any additional details!
